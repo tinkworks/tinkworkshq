@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>tinkworks</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; }
+      dt { font-weight: 600; margin-top: 1rem; }
+      dd { margin: 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>tinkworks</h1>
+      <p>Developer infrastructure: CI, builds and coding agents. Everything is on
+        <a href="https://github.com/tinkworks">GitHub</a>, and most of it is early.</p>
+
+      <h2>Products</h2>
+      <dl>
+        <dt><a href="https://mekkee.com">mek</a></dt>
+        <dd>A place for code, review and CI: decides which checks a change needs, reuses earlier results, and runs the rest. Being built.</dd>
+        <dt><a href="https://github.com/tinkworks/grotz">grotz</a></dt>
+        <dd>Remote cache and remote execution for Bazel on one machine that sleeps when nobody builds.</dd>
+        <dt><a href="https://github.com/tinkworks/waaagh">waaagh</a></dt>
+        <dd>Runs a repository's delivery loop with coding agents in parallel lanes: plan, implement, review, merge, verify.</dd>
+      </dl>
+
+      <h2>Tools</h2>
+      <dl>
+        <dt><a href="https://github.com/tinkworks/ci-verdict">ci-verdict</a></dt>
+        <dd>Decides which CI checks a change needs, and whether they all passed.</dd>
+        <dt><a href="https://github.com/tinkworks/release-plan">release-plan</a></dt>
+        <dd>Decides what a push, tag or pull request would release, before anything builds.</dd>
+        <dt><a href="https://github.com/tinkworks/lock-rules">lock-rules</a></dt>
+        <dd>Shows what a change did to Cargo.lock, and fails on the parts that need a person.</dd>
+        <dt><a href="https://github.com/tinkworks/repo-rules">repo-rules</a></dt>
+        <dd>Checks a repository's written rules without compiling anything.</dd>
+        <dt><a href="https://github.com/tinkworks/ci-setup">ci-setup</a></dt>
+        <dd>Gets a Rust CI job ready in one step: the code, the toolchain and the dependency cache at once.</dd>
+        <dt><a href="https://github.com/tinkworks/one-unit">one-unit</a></dt>
+        <dd>Runs one test, or lints one crate, and says whether it passed.</dd>
+        <dt><a href="https://github.com/tinkworks/erk">erk</a></dt>
+        <dd>Finds and removes secrets from text before it leaves your machine.</dd>
+        <dt><a href="https://github.com/tinkworks/reseetz">reseetz</a></dt>
+        <dd>Proves what a model said: a proxy between an agent and its model provider that keeps verifiable receipts.</dd>
+        <dt><a href="https://github.com/tinkworks/tot">tot</a></dt>
+        <dd>Small, fast decision models in Rust that classify, score and detect.</dd>
+        <dt><a href="https://github.com/tinkworks/rust-build">rust-build</a></dt>
+        <dd>Experimental Rust build tooling, references, and a CI pipeline.</dd>
+      </dl>
+    </main>
+  </body>
+</html>
